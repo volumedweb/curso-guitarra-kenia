@@ -169,7 +169,89 @@ const SITE_DATA = [
         ]
       }
     ]
-  }
+  },
+    {
+    id: "modulo-2-independencia-y-destreza",
+    titulo: "Módulo 2: Independencia y Destreza",
+    descripcion: "Soltando las manos.",
+    subtemas: [
+      {
+        id: "mano-izquierda-trastes",
+        titulo: "Mano izquierda (Trastes)",
+        bloques: [
+          {
+            tipo: "texto",
+            texto: "Al principio, tus dedos de la mano izquierda se sentirán torpes, unidos como si estuvieran pegados con pegamento y probablemente se cansarán rápido. Esto es completamente normal. Para tocar la guitarra, necesitamos entrenar una habilidad física nueva: la <strong>independencia de los dedos</strong>."
+          },
+          {
+            tipo: "texto",
+            texto: "Para lograrlo, el estándar de oro es el llamado \"ejercicio de la araña\". Consiste en asignar un dedo para cada traste contiguo en una sola cuerda (dedo índice en el traste 1, medio en el 2, anular en el 3 y meñique en el 4) e ir avanzando despacio. Este movimiento imita las patas de una araña al caminar y obliga a tus tendones a ganar flexibilidad, fuerza y precisión. Es el equivalente a ir al gimnasio, pero exclusivamente para los músculos de tu mano."
+          },
+          {
+            tipo: "texto",
+            texto: "<strong>Material Audiovisual de Apoyo</strong> — video recomendado del canal Chachi Guitar: \"El mejor ejercicio para estirar e independizar los dedos\". Excelente clase gráfica que muestra cómo realizar variaciones del ejercicio de la araña previniendo que los dedos se bloqueen por la tensión."
+          },
+          {
+            tipo: "video",
+            etiqueta: "Video guía",
+            youtubeId: "kGjYpbMT7ik"
+          }
+        ]
+      },
+      {
+        id: "mano-derecha-pua-dedos",
+        titulo: "Mano derecha (Púa/Dedos)",
+        bloques: [
+          {
+            tipo: "texto",
+            texto: "Tu mano izquierda elige las notas, pero tu mano derecha es el motor que las hace sonar. Si decides usar una <strong>púa</strong> (o plumilla), el primer paso es aprender a sostenerla correctamente: se toma como si fuera una llave para abrir una puerta, sujetándola suavemente entre el pulgar y el costado del dedo índice, dejando la punta libre para atacar las cuerdas. No la aprietes demasiado o tu brazo se tensará."
+          },
+          {
+            tipo: "texto",
+            texto: "La técnica fundamental aquí se llama <strong>\"púa alternada\"</strong> (o alternate picking). El error clásico del principiante es golpear las cuerdas siempre hacia abajo. La púa alternada te enseña a dar un golpe hacia abajo e, inmediatamente, aprovechar el movimiento de regreso para dar un golpe hacia arriba. Este movimiento de péndulo en tu muñeca es el gran secreto que, a futuro, te permitirá tocar muy rápido con el mínimo esfuerzo."
+          },
+          {
+            tipo: "texto",
+            texto: "<strong>Material Audiovisual de Apoyo</strong> — video recomendado del canal Sebastián Salinas: \"Técnica de púa alternada y rutina de práctica\". Muestra en primer plano el movimiento relajado de la muñeca y el agarre correcto, fundamental para lograr la mecánica de \"abajo/arriba\" sin engancharse en las cuerdas."
+          },
+          {
+            tipo: "video",
+            etiqueta: "Video guía",
+            youtubeId: "_2QiO9I2TcY"
+          }
+        ]
+      },
+      {
+        id: "coordinacion",
+        titulo: "Coordinación",
+        bloques: [
+          {
+            tipo: "texto",
+            texto: "Ahora que tu mano izquierda sabe qué pisar y tu derecha sabe cómo golpear, el reto final de este módulo es que <strong>trabajen en equipo</strong>."
+          },
+          {
+            tipo: "texto",
+            texto: "La coordinación perfecta ocurre cuando el instante exacto en el que tu dedo izquierdo aprieta la cuerda contra el metal del traste, coincide con el impacto de la púa. Si aprietas antes de tiempo, la nota no sonará; si aprietas después, sonará un zumbido metálico (trasteo)."
+          },
+          {
+            tipo: "destacado",
+            variante: "importante",
+            titulo: "Regla inquebrantable",
+            texto: "Usá un metrónomo a una velocidad muy lenta. La memoria muscular se construye tocando lento y muy limpio, la velocidad llegará sola con los días."
+          },
+          {
+            tipo: "texto",
+            texto: "<strong>Material Audiovisual de Apoyo</strong> — video recomendado del canal Tus Clases De Guitarra / Mario Freiria: \"Ejercicios de digitación y coordinación básicos\". Un tutorial fantástico paso a paso que conecta el trabajo de los dedos índice y medio (mano izquierda) con los golpes precisos de la púa (mano derecha)."
+          },
+          {
+            tipo: "video",
+            etiqueta: "Video guía",
+            youtubeId: "CUxLU2meHQI"
+          }
+        ]
+      }
+    ]
+  },
 ];
 
 /* ==========================================================================
